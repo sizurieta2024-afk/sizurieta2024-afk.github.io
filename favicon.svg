@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mesa Clara">
+  <rect width="64" height="64" rx="10" fill="#082f27"/>
+  <path d="M16 18h32v4H16zm0 12h32v4H16zm0 12h22v4H16z" fill="#f5eadc"/>
+  <path d="M46 40c3.3 0 6 2.7 6 6s-2.7 6-6 6-6-2.7-6-6 2.7-6 6-6Z" fill="#a71916"/>
+</svg>
+
